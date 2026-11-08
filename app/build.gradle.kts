@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.labroxy"
+    namespace = "com.sionque.labroxy"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.labroxy"
+        applicationId = "com.sionque.labroxy"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
