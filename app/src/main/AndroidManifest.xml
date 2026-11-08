@@ -21,9 +21,7 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:scheme="https" android:host="gitlab.com" />
-                <data android:scheme="https" android:host="gitlab.e.foundation" />
                 <data android:scheme="http" android:host="gitlab.com" />
-                <data android:scheme="http" android:host="gitlab.e.foundation" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.SEND" />
