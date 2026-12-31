@@ -1,0 +1,11 @@
+Labroxy is a native Android client for GitLab, built with Jetpack Compose and Material 3. Manage your work from your phone with a fast, modern interface.
+
+Features:
+• Dashboard for projects, groups and work items
+• Assigned work, merge requests, to-do list and notifications
+• Explore and search projects, groups and work items
+• Project details with open issues, merge requests, pipelines, boards, branches, stars and forks
+• Works with GitLab.com and self-managed GitLab hosts
+• Your host URL and personal access token are stored locally on your device
+
+Free and open source under GPL-3.0. No ads.
