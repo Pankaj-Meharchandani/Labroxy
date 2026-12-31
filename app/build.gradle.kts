@@ -17,6 +17,18 @@ android {
         versionName = "1.0"
     }
 
+    flavorDimensions += "distribution"
+    productFlavors {
+        create("github") {
+            dimension = "distribution"
+            applicationId = "com.sionque.labroxy"
+        }
+        create("fdroid") {
+            dimension = "distribution"
+            applicationId = "in.sionque.labroxy"
+        }
+    }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17

@@ -1,0 +1,1 @@
+First F-Droid release of Labroxy, a native Android client for GitLab.com and self-managed GitLab hosts.
